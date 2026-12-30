@@ -12,7 +12,7 @@ source:
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 2
   entry_points:
     - pypots-cli = pypots.cli.pypots_cli:main
 
@@ -37,7 +37,7 @@ requirements:
     - scipy
     - sympy
     - tensorboard
-    - transformers <=4.57.6
+    - transformers >=4.51.3,<=4.57.6
     - pytorch >=1.10.0
     - tsdb >=0.8
     - pygrinder >=0.7
